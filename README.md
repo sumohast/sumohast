@@ -1,14 +1,14 @@
-\<div align="center">
+<div align="center">
 
 # Hi there, I'm Moha 👋
 
 ### Software Engineer | Aspiring Cloud & DevOps Engineer
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Engineering;Networking+%26+Linux;Exploring+Cloud+%26+DevOps;Building+and+Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Software+Engineering;Networking+%26+Linux;Exploring+Cloud+%26+DevOps;Building+and+Learning+Every+Day)" alt="Typing SVG" />
+<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Engineering;Networking+%26+Linux;Exploring+Cloud+%26+DevOps;Building+and+Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Software+Engineering;Networking+%26+Linux;Exploring+Cloud+%26+DevOps;Building+and+Learning+Every+Day)" alt="Typing SVG" >
 
-\<p>   \<a href="[https://github.com/sumohast](https://github.com/sumohast)">     \<img src="[https://img.shields.io/github/followers/sumohast?label=Followers&style=social](https://img.shields.io/github/followers/sumohast?label=Followers\&style=social)" alt="GitHub Followers" />   \</a>   \<img src="[https://komarev.com/ghpvc/?username=sumohast&style=flat&color=blue](https://komarev.com/ghpvc/?username=sumohast\&style=flat\&color=blue)" alt="Profile Views" /> \</p>
+<p>   <a href="[https://github.com/sumohast](https://github.com/sumohast)">     <img src="[https://img.shields.io/github/followers/sumohast?label=Followers&style=social](https://img.shields.io/github/followers/sumohast?label=Followers\&style=social)" alt="GitHub Followers" >   </a>   <img src="[https://komarev.com/ghpvc/?username=sumohast&style=flat&color=blue](https://komarev.com/ghpvc/?username=sumohast\&style=flat\&color=blue)" alt="Profile Views" > </p>
 
-\</div>
+</div>
 
 ---
 
@@ -29,11 +29,11 @@ I enjoy learning by building projects, experimenting with technologies, and solv
 
 ## 🛠️ Technologies & Tools
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=python,django,linux,bash,git,github,vscode](https://skillicons.dev/icons?i=python,django,linux,bash,git,github,vscode)" alt="Technologies and Tools" />
+<img src="[https://skillicons.dev/icons?i=python,django,linux,bash,git,github,vscode](https://skillicons.dev/icons?i=python,django,linux,bash,git,github,vscode)" alt="Technologies and Tools" >
 
-\</div>
+</div>
 
 **Currently Exploring:**
 
@@ -82,20 +82,20 @@ A Python project focused on analyzing Persian typing patterns and errors to expl
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=sumohast&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sumohast\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />
+<img height="165" src="[https://github-readme-stats.vercel.app/api?username=sumohast&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sumohast\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" >
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sumohast&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sumohast\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
+<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sumohast&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sumohast\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" >
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 💡 Always Learning. Always Building.
 
 *Thanks for visiting my profile!*
 
-\</div>
+</div>
