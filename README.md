@@ -13,6 +13,13 @@
   <img src="https://komarev.com/ghpvc/?username=sumohast&style=flat&color=blue" alt="Profile Views" />
 </p>
 
+<a href="https://www.linkedin.com/in/mohammadsadegh-salehitabar-3a27b432b/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:sumohast@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
 </div>
 
 ---
@@ -78,6 +85,35 @@ A Python project focused on analyzing Persian typing patterns and errors to expl
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=sumohast&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumohast&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumohast/sumohast/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumohast/sumohast/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/sumohast/sumohast/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+---
+
+## 📫 Connect with Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/mohammadsadegh-salehitabar-3a27b432b/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:sumohast@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
 </div>
 
