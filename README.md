@@ -1,16 +1,87 @@
-## Hi there 👋
+\<div align="center">
 
-<!--
-**sumohast/sumohast** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Moha 👋
 
-Here are some ideas to get you started:
+### Software Engineer | Aspiring Cloud & DevOps Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+\<p>   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Engineering;Networking+%26+Linux;Exploring+Cloud+%26+DevOps;Building+and+Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Software+Engineering;Networking+%26+Linux;Exploring+Cloud+%26+DevOps;Building+and+Learning+Every+Day)" alt="Typing SVG" /> \</p>
+
+\<p>   \<a href="[https://github.com/sumohast](https://github.com/sumohast)">     \<img src="[https://img.shields.io/github/followers/sumohast?label=Followers&style=social](https://img.shields.io/github/followers/sumohast?label=Followers\&style=social)" alt="GitHub Followers" />   \</a>   \<img src="[https://komarev.com/ghpvc/?username=sumohast&style=flat&color=blue](https://komarev.com/ghpvc/?username=sumohast\&style=flat\&color=blue)" alt="Profile Views" /> \</p>
+
+\</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a Software Engineer interested in building reliable, scalable, and secure systems.
+
+- 🎓 Background in Software Engineering
+- 🌐 Completed **CCNA** and interested in computer networking.
+- 🐧 Working with Linux and exploring system administration.
+- ☁️ Currently learning Cloud Computing and DevOps practices.
+- ⚙️ Interested in automation, infrastructure management, containers, and CI/CD.
+- 🎯 Working toward becoming a **Cloud & DevOps Engineer**.
+
+I enjoy learning by building projects, experimenting with technologies, and solving real-world problems.
+
+## 🛠️ Technologies & Tools
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,django,linux,bash,git,github,vscode](https://skillicons.dev/icons?i=python,django,linux,bash,git,github,vscode)" alt="Technologies" /> \</p>
+
+**Currently Exploring:** Cloud Computing · Infrastructure · Docker · CI/CD · Automation
+
+## 🚀 Featured Projects
+
+### 🌐 TCP over UDP
+
+A Python implementation of a TCP-like reliable communication protocol over UDP.
+
+[View Repository](https://github.com/sumohast/TCP-over-UDP-)
+
+### 🎬 Enhanced SRT Translator
+
+A subtitle translation tool powered by Google's Gemini API, featuring batch processing and concurrent execution.
+
+[View Repository](https://github.com/sumohast/enhanced-srt-translator)
+
+### 🏢 Meeting Room
+
+A Django-based meeting room reservation system with room management, scheduling, and email notifications.
+
+[View Repository](https://github.com/sumohast/meet-room)
+
+### 🧠 Dysgraphia Analyzer
+
+A Python project focused on analyzing typing patterns and errors in Persian text.
+
+[View Repository](https://github.com/sumohast/dysgraphia_analyzer)
+
+## 📚 Currently Learning
+
+- Cloud Infrastructure and Services
+- Linux System Administration
+- Docker and Containerization
+- CI/CD Pipelines
+- Infrastructure Automation
+- Networking and System Design
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=sumohast&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sumohast\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sumohast&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sumohast\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 💡 Always Learning. Always Building.
+
+*Thanks for visiting my profile!*
+
+\</div>
